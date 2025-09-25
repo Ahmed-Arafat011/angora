@@ -1,0 +1,364 @@
+
+header{
+    background: linear-gradient( rgba(0, 0, 0, 0.589),rgba(0, 0, 0, 0.58)),
+    url(img/hero-bg\ \(1\).jpg)center/cover fixed no-repeat;
+    position: relative;
+    height: 100vh;
+}
+
+ 
+#navbarNav .nav-link {
+    position: relative;
+    color: white;
+
+}
+#navbarNav .nav-link::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: white;
+        transition: width .3s;
+
+}
+#navbarNav .nav-link.active::after{
+width: 80%;
+}
+#navbarNav .nav-link:hover:after{
+    width: 80%;
+}
+
+
+
+
+
+header .text .titles{
+    position: relative;
+       color: white;
+       font-weight: 30px;
+font-size: 50px;
+    text-align: center;
+ padding: 15px 0;
+}
+
+.text .titles::after{
+    content:"";
+    animation: typing 10s   linear infinite;
+   
+}
+
+
+.text .titles::before{
+    position: absolute;
+    content:"";
+    /* animation:typing 9s infinite ; */
+   
+   
+}
+@keyframes typing {
+0%{content: '|';}
+2%{content: 'D|';}
+4%{content: 'De|';}
+6%{content: 'Des|';}
+8%{content: 'Desi|';}
+10%{content: 'Desig|';}
+12%{content: 'Design|';}
+14%{content: 'Designe|';}
+16%{content: 'Designer|';}
+18%{content: 'Designe|';}
+19%{content: 'Design|';}
+20%{content: 'Desig|';}
+21%{content: 'Desi|';}
+22%{content: 'Des|';}
+23%{content: 'De|';}
+24%{content: 'D|';}
+25%{content: '|';}
+27%{content: 'D|';}
+29%{content: 'De|';}
+32%{content: 'Dev|';}
+34%{content: 'Deve|';}
+36%{content: 'Devel|';}
+38%{content: 'Develo|';}
+40%{content: 'Develop|';}
+41%{content: 'Develope|';}
+42%{content: 'Developer|';}
+43%{content: 'Develope|';}
+44%{content: 'Develop|';}
+45%{content: 'Develo|';}
+46%{content: 'Devel|';}
+47%{content: 'Deve|';}
+48%{content: 'Dev|';}
+49%{content: 'De|';}
+49.5%{content: 'D|';}
+50%{content: '|';}
+52%{content: 'F|';}
+53%{content: 'Fr|';}
+54%{content: 'Fre|';}
+56%{content: 'Free|';}
+58%{content: 'Freel|';}
+60%{content: 'Freela|';}
+62%{content: 'Freelan|';}
+63%{content: 'Freelanc|';}
+64%{content: 'Freelance|';}
+65%{content: 'Freelancer|';}
+66%{content: 'Freelance|';}
+67%{content: 'Freelanc|';}
+68%{content: 'Freelan|';}
+69%{content: 'Freela|';}
+70%{content: 'Freel|';}
+71%{content: 'Free|';}
+72%{content: 'Fre|';}
+73%{content: 'Fr|';}
+74%{content: 'F|';}
+75%{content: '|';}
+76%{content: 'P|';}
+77%{content: 'Ph|';}
+78%{content: 'Pho|';}
+79%{content: 'Phot|';}
+80%{content: 'Photo|';}
+81%{content: 'Photog|';}
+82%{content: 'Photogr|';}
+83%{content: 'Photogra|';}
+84%{content: 'Photograp|';}
+85%{content: 'Photograph|';}
+86%{content: 'Photographe|';}
+87%{content: 'Photographer|';}
+88%{content: 'Photographe|';}
+89%{content: 'Photograph|';}
+90%{content: 'Photograp|';}
+91%{content: 'Photogra|';}
+92%{content: 'Photogr|';}
+93%{content: 'Photog|';}
+94%{content: 'Phot|';}
+95%{content: 'Pho|';}
+96%{content: 'Ph|';}
+98%{content: 'P|';}
+100%{content: '|';}
+
+}
+
+.head::before{
+    position: absolute;
+    content: "";
+}
+.head::after{
+    width: 20px;
+    height:5px ;
+    color: blue;
+}
+.semi-heading{
+    position: relative;
+    padding: 15px 0;
+    margin-top: 30px;
+
+
+}
+.semi-heading::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100px;
+    height: 3px;
+    /* color: blue; */
+    background-color: var(--bs-blue);
+}
+
+
+
+                         /* ----- heading----------- */
+.heading{
+    position: relative;
+     text-align: center;
+     padding-bottom: 50px;
+}
+.heading h2{
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+}  
+   
+.heading::after{
+    position: absolute;
+    content: "";
+    width: 50px;
+    height: 5px;
+    bottom: 44px;
+    left: 48%;
+    /* transform: translate(50%); */
+    background-color: var(--bs-blue);
+}                   
+
+
+
+#Services .row .col div i{
+    font-size: 40px; 
+    border-radius: 50%;
+    border: 9px solid var(--bs-blue);
+    width: 120px;
+    height: 120px;
+display:flex;
+justify-content: center;
+align-items: center;
+    transition: .3s;
+}
+.col div i:hover{
+    border-color: gray;
+    background-color: var(--bs-blue);
+color: white;
+}
+
+
+
+
+
+.stats{
+    background: linear-gradient(#0077ffa8 , #0077ffb1) ,url(img/post-3\ \(1\).jpg) center/cover fixed no-repeat;
+    color: white;
+    height: 450px;
+    text-align: center;
+    
+}
+.stats div i{
+    border: 9px solid white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    font-size: 15px;
+    display: grid;
+    place-content: center;
+    
+}
+
+
+.all{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.all i{
+    border: 3px solid var(--bs-blue);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--bs-blue);
+    font-size: 20px;
+   
+}
+.img img{
+transition: .8s ;
+}
+.img img:hover{
+    transform: scale(1.2);
+}
+
+
+
+
+
+.carousel-inner .test1{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+   
+}
+.carousel-inner .test2{
+    width: 100px;
+    height: 160px;
+    border-radius: 50%;
+}
+
+#Customer-opinions{
+    background: linear-gradient(#0077ffa8 , #0077ffb1) ,url(img/overlay-bg\ \(1\).jpg) center/cover fixed no-repeat;
+    height: 700px;
+    text-align: center;
+display: flex;
+align-items: center;
+color: white;
+}
+#carouselExampleIndicators .carousel-indicators{
+    bottom: -40px;
+}
+.card .imgs{
+    position: relative;
+}
+.card .imgs::after{
+    position: absolute;
+    content: "TRAVEL";
+    bottom: -10px;
+    left: 50%;
+    border-radius: 10px;
+    font-size: 13px;
+    padding: 7px 15px;
+    background: var(--bs-blue);
+    color: white;
+    transform: translate(-50%);
+}
+
+
+
+.card-title:hover{
+    color: var(--bs-blue);
+}
+
+
+
+.massege{
+    position: relative;
+}
+.massege::after{
+    position: absolute;
+    content: "";
+    bottom: -9px;
+    left: 0;
+    width:100px ;
+    height: 3px;
+    background-color: var(--bs-blue);
+}
+button{
+     background-color: var(--bs-blue);
+     padding: 13px 22px;
+     
+     color: white;
+     border: 0;
+     transition: .5s;
+}
+button:hover{
+    background-color: rgba(0, 115, 255, 0.808);
+    box-shadow: 0 0 0 4px rgb(223, 219, 219);
+}
+.menue li i{
+    
+
+    font-size: 20px; 
+    border-radius: 50%;
+    border: 5px solid var(--bs-blue);
+    width: 50px;
+    height: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+    transition: .3s;
+}
+.menue li i:hover{
+    border-color: rgb(221, 214, 214);
+    background-color: var(--bs-blue);
+    color: white;
+}
+
+
+#contact{
+     background: linear-gradient(#0077ffa8 , #0077ffb1) ,url(img/overlay-bg\ \(1\).jpg) center/cover fixed no-repeat;
+    height: 800px;
+    overflow: auto;
+    
+}
+#contact .container{
+  margin-top: 10%;
+}
